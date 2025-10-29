@@ -1,6 +1,6 @@
 services:
   web:
-    image: tvi02/secdev-app:latest
+    image: iluhander/secdev-app:latest
     container_name: secdev-seed-web
     ports:
       - "8000:8000"
